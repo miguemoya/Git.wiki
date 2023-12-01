@@ -41,12 +41,12 @@ Los ficheros en preparación son ficheros que están listos para ser confirmados
 * The staging area (el área de preparación)
 
 `git add nombrefichero` <br>
-`git add *.txt   <br>`
-`git add .       <br>`
-`git add --all   <br>`
-`git add -A      <br>`
+`git add *.txt`   <br>
+`git add . `      <br>
+`git add --all`   <br>
+`git add -A`      <br>
 
-Una vez hecho un commit, si hacemos `git add Newfile.txt`, se añade al stage, si lo hicimos por error, hay dos formas de retirarlos del stage:
+Una vez hecho un commit, si hacemos `git add Newfile.txt`, se añade al stage, si lo hicimos por error, hay dos formas de retirarlos del stage: <br>
 `git reset HEAD Newfile.txt` <br> 
 `git rm Newfile.txt  --cached`    (usar `--cached` para conservar el archivo, o `-f` para forzar su eliminación) <br>
 
@@ -70,37 +70,39 @@ Más bonito:
 
 
 ## Ramas (branch)
-Consultar la rama actual `git branch`: 
+Consultar la rama actual `git branch`: <br>
 `usuario@maquina:~/datos/Git$ git branch` <br>
 `* master` <br>
  
-Crear una nueva rama (desarrollo): 
+Crear una nueva rama (desarrollo): <br>
 `usuario@maquina:~/datos/Git$ git branch desarrollo` <br>
 `usuario@maquina:~/datos/Git$ git branch` <br>
 `  desarrollo` <br> 
 `* master` <br>
 			
-Cambiar de rama:	 
+Cambiar de rama: <br>
 `usuario@maquina:~/datos/Git$ git checkout desarrollo` <br>
 `M       apuntes_git.ctb` <br>
 `Cambiado a rama 'desarrollo'` <br>
 
-Uniendo ramas
-### unir la rama desarrollo a la rama master
-situarse en la rama master
+## Uniendo ramas
+Unir la rama desarrollo a la rama master
+situarse en la rama master <br>
 `git checkout master` <br>
 `git merge desarrollo` <br>
 
 
 ## Ignorar ficheros en el repositorio
-Ignorar ciertos ficheros:
+Ignorar ciertos ficheros: <br>
 `.gitignore` <br>
 `# ignorar ficheros temporales` <br>
 `*.tmp` <br>
 
 ## Configurar remoto
+`usuario@maquina:~/datos/Git/Git.wiki$ git remote -v` <br>
+`origin  https://github.com/miguemoya/Git.wiki.git (fetch)` <br>
+`origin  https://github.com/miguemoya/Git.wiki.git (push)` <br>
 
-## Deshacer cambios
 
 ## Alias
 
@@ -121,7 +123,12 @@ Instalar git-gui
 
 Ejecutar git-gui
 `git citool`  o `git gui`  <br>
-	
+
+
+## Deshacer cambios
+Git Revert
+Git Reset
+
 ## Stash
 
 `git stash save “comentario opcional para documentar”`  <br>
