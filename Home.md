@@ -1,35 +1,81 @@
-Welcome to the Git wiki!
+# Wiki apuntes de Git
 
 ## Configurar Git
 
-## Crear un repositorio
-   git init
+
+`git config --global user.name "nombre"` <br>
+`git config --global user.email "email@mail.org"` <br>
+
+`git config --system user.name "nombre"` <br>
+`git config --system user.email "email@mail.org"` <br>
+
+`git config user.name "nombre"` <br>
+`git config user.email "email@mail.org"` <br>
+
+
+
+## Crear un repositorio 
+   `git init` <br>
 
 ## Consultar el estado del repositorio
-git status
+`git status` <br>
 
 ## Añadir ficheros al repositorio
-git add nombrefichero
-git add *.txt
-git add .
-git add --all 
-git add -A
 
-untracked		  unmodified		   modified		   staged
-    |---añadir el fichero --->|---editar el fichero--->|---stage el fichero--->|
-    |<--eliminar el fichero-->|
-    |                         |<---------------------commit------------------->|
+Una de las funciones centrales de Git son los conceptos de Entorno de Preparación y Confirmación.
+
+Mientras trabajas, puedes ir añadiendo, editando y eliminando ficheros. Pero cada vez que llegues a un hito o termines una parte del trabajo, debes añadir los ficheros a un Entorno de Preparación.
+
+Los ficheros en preparación son ficheros que están listos para ser confirmados en el repositorio en el que está trabajando. 
+
+`untracked	        	  unmodified		        modified		         staged`    <br>
+`    |---añadir el fichero --->|---editar el fichero--->|---stage el fichero--->|`      <br>
+`    |<--eliminar el fichero-->|`                                                       <br>
+`    |                         |<---------------------commit------------------->|`      <br>
 		
+* Stage (etapa, fase, escenario, estado, nivel, ciclo)
+* Unstage (desenganchar, retirar)
+* The staging area (el área de preparación)
 
-Stage (etapa, fase, escenario, estado, nivel, ciclo)
-Unstage (desenganchar, retirar)
-The staging area (el área de preparación)
+`git add nombrefichero` <br>
+`git add *.txt   <br>`
+`git add .       <br>`
+`git add --all   <br>`
+`git add -A      <br>`
 
-Una vez hecho un commit, si hacemos git add Newfile.txt, se añade al stage, si lo hicimos por error, hay dos formas de retirarlos del stage:
-* git reset HEAD Newfile.txt 
-* git rm Newfile.txt  --cached    (usar --cached para conservar el archivo, o -f para forzar su eliminación)
+Una vez hecho un commit, si hacemos `git add Newfile.txt`, se añade al stage, si lo hicimos por error, hay dos formas de retirarlos del stage: <br>
+`git reset HEAD Newfile.txt` <br> 
+`git rm Newfile.txt  --cached`    (usar `--cached` para conservar el archivo, o `-f` para forzar su eliminación) <br>
+
+## Commit
+Añadir commits mantiene un registro de nuestros progresos y cambios a medida que trabajamos. Git considera cada commit como un punto de cambio o "punto de guardado". Es un punto en el proyecto al que puedes volver si encuentras un error o quieres hacer un cambio.
+
+Cuando hacemos un commit, siempre debemos incluir un mensaje.
+
+`git commit -m "Primera versión de apuntes de Git"` <br>
+
+A veces, cuando se realizan pequeños cambios, utilizar el entorno de preparación (`git add`) parece una pérdida de tiempo. Es posible confirmar los cambios directamente, saltándose el entorno de preparación. Con la opción -a se prepararán automáticamente todos los archivos modificados y rastreados.
+
+`git commit -a -m "Modificar fichero index.html con una línea nueva"` <br>
+
+## Ramas (branch)
+ 	consultar la rama actual `git branch`: <br> 
+			`usuario@maquina:~/datos/Git$ git branch` <br>
+			`* master` <br>
+ 
+	crear una nueva rama: <br>
+			`usuario@maquina:~/datos/Git$ git branch desarrollo` <br>
+			`usuario@maquina:~/datos/Git$ git branch` <br>
+			`  desarrollo` <br> 
+			`* master` <br>
+			
+	cambiar de rama	<br> 
+			usuario@maquina:~/datos/Git$ git checkout desarrollo 
+			M       apuntes_git.ctb 
+			Cambiado a rama 'desarrollo'
 
 
+ 
 
 
 
