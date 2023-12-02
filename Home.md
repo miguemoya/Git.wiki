@@ -31,14 +31,18 @@ Mientras trabajas, puedes ir añadiendo, editando y eliminando ficheros. Pero ca
 
 Los ficheros en preparación son ficheros que están listos para ser confirmados en el repositorio en el que se está trabajando. 
 
-`untracked	        	  unmodified		        modified		         staged`    <br>
-`    |---añadir el fichero --->|---editar el fichero--->|---stage el fichero--->|`      <br>
-`    |<--eliminar el fichero-->|`                                                       <br>
-`    |                         |<---------------------commit------------------->|`      <br>
-		
+```
+untracked	        	  unmodified		        modified		          staged
+    |----añadir el fichero--->|----editar el fichero--->|----prepara el fichero--->|
+    |<--eliminar el fichero---|                                             
+    |                         |<-----------------------commit----------------------|
+``` 
+
+* untracked (sin seguimiento)
 * Stage (etapa, fase, escenario, estado, nivel, ciclo)
 * Unstage (desenganchar, retirar)
 * The staging area (el área de preparación)
+
 
 `git add nombrefichero` <br>
 `git add *.txt`   <br>
@@ -61,6 +65,7 @@ A veces, cuando se realizan pequeños cambios, utilizar el entorno de preparaci�
 
 `git commit -a -m "Modificar fichero index.html con una línea nueva"` <br>
 
+El puntero HEAD es la referencia al último commit.
 
 ## Consultar el historial
 `git log` <br>
