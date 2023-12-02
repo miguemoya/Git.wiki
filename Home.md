@@ -4,15 +4,15 @@
 
 Nivel de configuración:  
 
-global (disponible para todos los repositorios del usuario actual) 	
+global (disponible para todos los repositorios del usuario actual) 	<br>
 `git config --global user.name "nombre"` <br>
 `git config --global user.email "email@mail.org"` <br>
 
-system (disponible para todos  users/repos) 
+system (disponible para todos  users/repos) <br>
 `git config --system user.name "nombre"` <br>
 `git config --system user.email "email@mail.org"` <br>
 
-repository (por defecto, solo aplicable al repo actual)
+repository (por defecto, solo aplicable al repo actual) <br>
 `git config user.name "nombre"` <br>
 `git config user.email "email@mail.org"` <br>
 
@@ -69,8 +69,9 @@ Más bonito:
 `git log --graph --decorate --pretty=oneline --abbrev-commit` <br>
 
 
-## Ramas (branch)
-Consultar la rama actual `git branch`: <br>
+## Ramas (branch) 
+Consultar la rama actual <br>
+`git branch`: <br>
 `usuario@maquina:~/datos/Git$ git branch` <br>
 `* master` <br>
  
@@ -106,7 +107,7 @@ Ignorar ciertos ficheros: <br>
 
 ## Alias
 
-Crear un alias para el comando anterior con git config:
+Crear un alias para el comando anterior con git config: <br>
 `usuario@maquina:~/datos/Git$ git config --global alias.tree 'log --graph --decorate --pretty=oneline --abbrev-commit'` <br> 
 `usuario@maquina:~/datos/Git$ git tree ` <br>
 `* f82a7aa (HEAD -> desarrollo) nuevos apuntes de GIT en desarrollo ` <br>
