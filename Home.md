@@ -87,11 +87,12 @@ Cambiar de rama: <br>
 `Cambiado a rama 'desarrollo'` <br>
 
 ## Uniendo ramas
-Unir la rama desarrollo a la rama master
+Unir la rama desarrollo a la rama master <br>
 situarse en la rama master <br>
-`git checkout master` <br>
-`git merge desarrollo` <br>
-
+```
+git checkout master 
+git merge desarrollo 
+```
 
 ## Ignorar ficheros en el repositorio
 Ignorar ciertos ficheros: <br>
