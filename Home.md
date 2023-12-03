@@ -97,6 +97,10 @@ Borrar rama: <br>
 cambiar antes a otra rama con `git checkout -` <br>
 `git branch -d desarrollo`
 
+Comparar ramas: <br>
+`git diff master..desarrollo`
+
+
 ## Uniendo ramas
 Unir la rama desarrollo a la rama master <br>
 situarse en la rama master <br>
