@@ -85,6 +85,8 @@ Crear una nueva rama (desarrollo): <br>
 `usuario@maquina:~/datos/Git$ git branch` <br>
 `  desarrollo` <br> 
 `* master` <br>
+
+también con git checkout desarrollo
 			
 Cambiar de rama: <br>
 `usuario@maquina:~/datos/Git$ git checkout desarrollo` <br>
@@ -130,6 +132,11 @@ Instalar git-gui
 
 Ejecutar git-gui
 `git citool`  o `git gui`  <br>
+
+## Marcar un commit con una etiqueta
+Normalmente para destacar cosas importantes como una release o corregir un bug particular.
+
+ `git tag –a MyTagName –m "This is my first tag"`
 
 
 ## Deshacer cambios
