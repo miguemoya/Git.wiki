@@ -86,12 +86,16 @@ Crear una nueva rama (desarrollo): <br>
 `  desarrollo` <br> 
 `* master` <br>
 
-también con git checkout desarrollo
+también se puede crear con `git checkout -b desarrollo`
 			
 Cambiar de rama: <br>
 `usuario@maquina:~/datos/Git$ git checkout desarrollo` <br>
 `M       apuntes_git.ctb` <br>
 `Cambiado a rama 'desarrollo'` <br>
+
+Borrar rama: <br>
+cambiar antes a otra rama con `git checkout -` <br>
+`git branch -d desarrollo`
 
 ## Uniendo ramas
 Unir la rama desarrollo a la rama master <br>
